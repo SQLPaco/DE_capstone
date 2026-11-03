@@ -1,0 +1,26 @@
+[
+  {
+    "transaction_id": 1001,
+    "account_id": 501,
+    "transaction_type": "deposit",
+    "amount": "250.75"
+  },
+  {
+    "transaction_id": 1002,
+    "account_id": 502,
+    "transaction_type": "withdrawal",
+    "amount": "-80.00"
+  },
+  {
+    "transaction_id": 1003,
+    "account_id": 501,
+    "transaction_type": "payment",
+    "amount": "invalid"
+  },
+  {
+    "transaction_id": 1004,
+    "account_id": 503,
+    "transaction_type": "deposit",
+    "amount": "1250.00"
+  }
+]
