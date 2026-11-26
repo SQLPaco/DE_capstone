@@ -214,7 +214,7 @@ The capstone will be considered complete when it can demonstrate:
 
 ## Progress
 
-- [ ] Week 0 — Baseline and setup
+- [x] Week 0 — Baseline and setup
 - [ ] Week 1 — Production-style Python
 - [ ] Week 2 — Advanced SQL and analytical modeling
 - [ ] Week 3 — ETL/ELT, APIs, and incremental loading

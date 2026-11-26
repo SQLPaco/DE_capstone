@@ -1,0 +1,4 @@
+transaction_id,account_id,transaction_type,amount
+1001,501,DEPOSIT,250.75
+1002,502,WITHDRAWAL,-80.0
+1004,503,DEPOSIT,1250.0
