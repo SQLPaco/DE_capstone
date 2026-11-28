@@ -1,4 +1,5 @@
 import json
+import csv
 
 def read_json(path):
     with path.open("r", encoding="utf-8") as file: ## Opens a file
