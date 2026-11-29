@@ -1,8 +1,7 @@
 import json
 import csv
-from pathlib import Path as path
 
-def read_json():
+def read_json(path):
     with path.open("r", encoding="utf-8") as file: ## Opens a file
         load = json.load(file) ## Loads a json file
         return(load)
